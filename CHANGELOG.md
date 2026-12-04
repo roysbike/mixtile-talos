@@ -5,6 +5,8 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.7.3] - 2026-12-04
+
 ### Changed
 
 - Talos v1.14.7 (Linux 6.18.65, etcd 3.7.4, Go 1.26.11): seven kernel
