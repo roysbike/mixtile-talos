@@ -13,11 +13,11 @@ spec:
       - name: PKGS_PREFIX
         defaultValue: ghcr.io/siderolabs
       - name: PKGS
-        defaultValue: v1.14.0-48-gf4bda77
+        defaultValue: v1.14.0-66-ga1a4897
       - name: TOOLS_PREFIX
         defaultValue: ghcr.io/siderolabs
       - name: TOOLS
-        defaultValue: v1.14.0-11-g8dad45e
+        defaultValue: v1.14.0-12-g5959f76
 ---
 kind: common.Build
 spec:

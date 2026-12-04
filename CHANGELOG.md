@@ -5,6 +5,18 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Talos v1.14.7 (Linux 6.18.65, etcd 3.7.4, Go 1.26.11): seven kernel
+  stable updates since 6.18.58, and the virtio GSO fixes of v1.14.7. The
+  kernel tree for the openmiop modules follows siderolabs/pkgs a1a4897
+  (`v1.14.0-66-ga1a4897`: config with MEMORY_FAILURE, ARM FF-A, SMMUv3
+  SVA; patch 0019 is now the virtio_net_hdr GSO fix, 0020 the UDP tunnel
+  GSO check), tools `v1.14.0-12-g5959f76`; openmiop 0.7.1-v1.14.7, same
+  pcie-ep-net v0.7.1 code. Extensions as built for v1.14.7: DRBD 9.3.5
+  (from 9.3.4), ZFS 2.4.4, panfrost 20261019. Installer machinery
+  v1.14.7.
+
 ## [0.7.2] - 2026-11-04
 
 Blade OS of OpenMIOP Stack v0.7.2: v0.7.1 on Talos v1.14.5, openmiop

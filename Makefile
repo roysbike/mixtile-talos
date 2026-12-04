@@ -4,9 +4,9 @@ ARTIFACTS ?= _out
 PLATFORM ?= linux/arm64
 PROGRESS ?= auto
 PKGS_PREFIX ?= ghcr.io/siderolabs
-PKGS ?= v1.14.0-48-gf4bda77
+PKGS ?= v1.14.0-66-ga1a4897
 TOOLS_PREFIX ?= ghcr.io/siderolabs
-TOOLS ?= v1.14.0-11-g8dad45e
+TOOLS ?= v1.14.0-12-g5959f76
 SOURCE_DATE_EPOCH ?= $(shell git log -1 --pretty=%ct)
 
 BUILD_ARGS = --file=Pkgfile
