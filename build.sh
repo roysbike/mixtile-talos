@@ -4,9 +4,9 @@ set -Eeuo pipefail
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 cd "${ROOT}"
 
-TALOS_VERSION=${TALOS_VERSION:-v1.14.5}
-PKGS=${PKGS:-v1.14.0-48-gf4bda77}
-TOOLS=${TOOLS:-v1.14.0-11-g8dad45e}
+TALOS_VERSION=${TALOS_VERSION:-v1.14.7}
+PKGS=${PKGS:-v1.14.0-66-ga1a4897}
+TOOLS=${TOOLS:-v1.14.0-12-g5959f76}
 REGISTRY=${REGISTRY:-ghcr.io}
 USERNAME=${USERNAME:-}
 IMAGE_TAG=${IMAGE_TAG:-v0.3.0}
@@ -28,10 +28,10 @@ BUILD_CACHE=${BUILD_CACHE:-}
 # so without this every build compiles vmlinux again (~45 min).
 KERNEL_IMAGE=${KERNEL_IMAGE:-0}
 
-DRBD_EXTENSION=${DRBD_EXTENSION:-ghcr.io/siderolabs/drbd:9.3.4-${TALOS_VERSION}}
+DRBD_EXTENSION=${DRBD_EXTENSION:-ghcr.io/siderolabs/drbd:9.3.5-${TALOS_VERSION}}
 ZFS_EXTENSION=${ZFS_EXTENSION:-ghcr.io/siderolabs/zfs:2.4.4-${TALOS_VERSION}}
 ISCSI_EXTENSION=${ISCSI_EXTENSION:-ghcr.io/siderolabs/iscsi-tools:v0.2.0}
-PANFROST_EXTENSION=${PANFROST_EXTENSION:-ghcr.io/siderolabs/panfrost:20260916-${TALOS_VERSION}}
+PANFROST_EXTENSION=${PANFROST_EXTENSION:-ghcr.io/siderolabs/panfrost:20261019-${TALOS_VERSION}}
 RKNN_EXTENSION=${RKNN_EXTENSION:-ghcr.io/siderolabs/rockchip-rknn:${TALOS_VERSION}}
 
 # Extension tags are not immutable: in October 2026 Sidero pushed drbd and
