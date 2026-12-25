@@ -5,6 +5,17 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Talos v1.14.9 (Linux 6.18.70, etcd 3.7.5, runc 1.5.4, containerd
+  2.3.8, Go 1.26.12): five kernel stable updates since 6.18.65; the
+  installer refuses a disk in use; CRI starts after the TPM lock. The
+  kernel tree for the openmiop modules follows siderolabs/pkgs 0d77e64
+  (`v1.14.0-74-g0d77e64`: libceph, efistub and virtio GSO patches dropped,
+  now in 6.18.70), tools `v1.14.0-13-g8e313ce`; openmiop 0.7.1-v1.14.9,
+  same pcie-ep-net v0.7.1 code. Extensions as built for v1.14.9: DRBD
+  9.3.5, ZFS 2.4.4, panfrost 20261124. Installer machinery v1.14.9.
+
 ## [0.7.3] - 2026-12-04
 
 ### Changed

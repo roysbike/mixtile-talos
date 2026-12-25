@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-PKGS_REF=${PKGS_REF:-a1a4897}
-TALOS_REF=${TALOS_REF:-v1.14.7}
+PKGS_REF=${PKGS_REF:-0d77e64}
+TALOS_REF=${TALOS_REF:-v1.14.9}
 CONFIG=${1:-}
 
 tmp=$(mktemp -d)
