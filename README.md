@@ -14,7 +14,7 @@ v0.7.4. Release notes: [v0.7.4](docs/release-notes/v0.7.4.md) · [v0.7.3](docs/r
 [CHANGELOG.md](CHANGELOG.md).
 
 ```
-ghcr.io/roysbike/mixtile-talos-installer:v0.7.4
+ghcr.io/roysbike/mixtile-talos-installer@sha256:066b79ec833b3e5e3569ff62baf398620ddf8b621dc73076b1b384b5dcd50d8f
 ```
 
 ## Contents
@@ -183,9 +183,9 @@ parameters (queues, CPUs, offloads) go into
 ## Upgrade a node
 
 ```sh
-talosctl -n <node> upgrade --image ghcr.io/roysbike/mixtile-talos-installer:v0.7.4
+talosctl -n <node> upgrade --image ghcr.io/roysbike/mixtile-talos-installer@sha256:066b79ec833b3e5e3569ff62baf398620ddf8b621dc73076b1b384b5dcd50d8f
 talosctl -n <node> patch mc --mode no-reboot \
-  -p '{"machine":{"install":{"image":"ghcr.io/roysbike/mixtile-talos-installer:v0.7.4"}}}'
+  -p '{"machine":{"install":{"image":"ghcr.io/roysbike/mixtile-talos-installer@sha256:066b79ec833b3e5e3569ff62baf398620ddf8b621dc73076b1b384b5dcd50d8f"}}}'
 ```
 
 * **One node at a time.** Before the next node: etcd has all members,
