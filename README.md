@@ -8,13 +8,13 @@ repository builds a Talos ARM64 board overlay (U-Boot, device tree,
 installer), the `openmiop` system extension and ready-to-flash disk and
 installer images. Nothing has to be compiled on the blades.
 
-**Current release: [v0.7.3](https://github.com/roysbike/mixtile-talos/releases/tag/v0.7.3)**
-(2026-12-04): Talos v1.14.7, Linux 6.18.65-talos, part of OpenMIOP Stack
-v0.7.3. Release notes: [v0.7.3](docs/release-notes/v0.7.3.md) · [v0.7.2](docs/release-notes/v0.7.2.md) · [v0.7.1](docs/release-notes/v0.7.1.md) · [v0.7.0](docs/release-notes/v0.7.0.md) · [v0.6.2](docs/release-notes/v0.6.2.md) ·
+**Current release: [v0.7.4](https://github.com/roysbike/mixtile-talos/releases/tag/v0.7.4)**
+(2026-12-26): Talos v1.14.9, Linux 6.18.70-talos, part of OpenMIOP Stack
+v0.7.4. Release notes: [v0.7.4](docs/release-notes/v0.7.4.md) · [v0.7.3](docs/release-notes/v0.7.3.md) · [v0.7.2](docs/release-notes/v0.7.2.md) · [v0.7.1](docs/release-notes/v0.7.1.md) · [v0.7.0](docs/release-notes/v0.7.0.md) · [v0.6.2](docs/release-notes/v0.6.2.md) ·
 [CHANGELOG.md](CHANGELOG.md).
 
 ```
-ghcr.io/roysbike/mixtile-talos-installer@sha256:f3afbb0c4fb5238bf58195b0d20477aae4ae335294cbc454917d27d3dac6c249
+ghcr.io/roysbike/mixtile-talos-installer:v0.7.4
 ```
 
 ## Contents
@@ -38,10 +38,10 @@ Mixtile ships the Cluster Box with its own BMC firmware and its own blade
 network driver (MIOP). The **OpenMIOP Stack** is an independent, open
 replacement made of three repositories that are released together:
 
-| Repository | What it gives you | Stack v0.7.3 |
+| Repository | What it gives you | Stack v0.7.4 |
 | --- | --- | --- |
 | [pcie-ep-net](https://github.com/roysbike/pcie-ep-net) | the blade driver `openmiop-ep` (`omi0`), the BMC module `omi-rc`, the Blade 3 board modules | [v0.7.1](https://github.com/roysbike/pcie-ep-net/releases/tag/v0.7.1) |
-| **mixtile-talos** (this one) | Talos Linux (Kubernetes) for Blade 3 with openmiop built in | [v0.7.3](https://github.com/roysbike/mixtile-talos/releases/tag/v0.7.3) (Talos v1.14.7) |
+| **mixtile-talos** (this one) | Talos Linux (Kubernetes) for Blade 3 with openmiop built in | [v0.7.4](https://github.com/roysbike/mixtile-talos/releases/tag/v0.7.4) (Talos v1.14.9) |
 | [mixtile-clusterbox-mt7620a-openwrt](https://github.com/roysbike/mixtile-clusterbox-mt7620a-openwrt) | OpenWrt for the BMC: blade power and consoles, the BMC side of openmiop, the cluster's network edge, web UI, updates | [v0.4.8](https://github.com/roysbike/mixtile-clusterbox-mt7620a-openwrt/releases/tag/v0.4.8) (OpenWrt 25.12) |
 
 ```
@@ -54,8 +54,8 @@ replacement made of three repositories that are released together:
 
 ## Features
 
-* **Official Talos, official kernel.** Talos v1.14.7 with the Siderolabs
-  kernel 6.18.65-talos and the official extensions built for it (DRBD,
+* **Official Talos, official kernel.** Talos v1.14.9 with the Siderolabs
+  kernel 6.18.70-talos and the official extensions built for it (DRBD,
   ZFS, iSCSI, Panfrost GPU, Rockchip NPU).
 * **Blade 3 board support.** Device tree and U-Boot 2026.07 for the
   Blade 3 (from the Armbian mainline port), TF-A and the Rockchip DDR
@@ -89,14 +89,14 @@ is not a tested configuration.
 
 | Component | Version / source |
 | --- | --- |
-| Talos, imager | v1.14.7 |
-| Kernel | 6.18.65-talos (the official Talos kernel; Talos packages `v1.14.0-66-ga1a4897`) |
+| Talos, imager | v1.14.9 |
+| Kernel | 6.18.70-talos (the official Talos kernel; Talos packages `v1.14.0-74-g0d77e64`) |
 | U-Boot | v2026.07, Blade 3 configuration from the Armbian mainline port |
 | TF-A | `lts-v2.14.6` |
 | DDR training blob | rkbin `74213af1` |
 | Device tree | `rk3588-mixtile-blade3.dtb` (Armbian port + Cluster Box PCIe changes, see [Technical details](#technical-details)) |
-| openmiop extension | `0.7.1-v1.14.7`: `openmiop-ep`, `blade3-nvme-recover`, `blade3-leds` from [pcie-ep-net v0.7.1](https://github.com/roysbike/pcie-ep-net/releases/tag/v0.7.1) |
-| Official extensions | `drbd 9.3.5`, `zfs 2.4.4`, `iscsi-tools v0.2.0`, `panfrost`, `rockchip-rknn` (the v1.14.7 builds, pinned by digest) |
+| openmiop extension | `0.7.1-v1.14.9`: `openmiop-ep`, `blade3-nvme-recover`, `blade3-leds` from [pcie-ep-net v0.7.1](https://github.com/roysbike/pcie-ep-net/releases/tag/v0.7.1) |
+| Official extensions | `drbd 9.3.5`, `zfs 2.4.4`, `iscsi-tools v0.2.0`, `panfrost`, `rockchip-rknn` (the v1.14.9 builds, pinned by digest) |
 | Kernel arguments | `console=tty0 console=ttyS2,1500000n8 cma=128MB … -module.sig_enforce sysctl.net.core.default_qdisc=fq` |
 
 Release assets:
@@ -104,8 +104,8 @@ Release assets:
 | File | Use |
 | --- | --- |
 | installer `ghcr.io/roysbike/mixtile-talos-installer@sha256:…` | `talosctl upgrade` and `machine.install.image` |
-| `openmiop-0.7.3-blade3-talos-1.14.7-arm64.raw.xz` | disk image for a new node (eMMC) |
-| `openmiop-0.7.3-blade3-talos-1.14.7-arm64-boot-files.tar.gz` | DTB, `u-boot-rockchip.bin`, `openmiop-ep.ko`, extension manifest |
+| `openmiop-0.7.4-blade3-talos-1.14.9-arm64.raw.xz` | disk image for a new node (eMMC) |
+| `openmiop-0.7.4-blade3-talos-1.14.9-arm64-boot-files.tar.gz` | DTB, `u-boot-rockchip.bin`, `openmiop-ep.ko`, extension manifest |
 | `SHA256SUMS`, `BUILD-INFO.txt` | checksums, build record (commit, versions, digests) |
 
 ## Install a new node
@@ -127,7 +127,7 @@ Each blade is flashed on its own, over USB in MaskROM mode.
 4. Write the image:
 
    ```sh
-   ./scripts/flash-blade3-macos.sh --image openmiop-0.7.3-blade3-talos-1.14.7-arm64.raw.xz \
+   ./scripts/flash-blade3-macos.sh --image openmiop-0.7.4-blade3-talos-1.14.9-arm64.raw.xz \
        --loader rk3588_spl_loader_v1.08.111.bin
    ```
 
@@ -137,7 +137,7 @@ Each blade is flashed on its own, over USB in MaskROM mode.
    `rkdeveloptool wl 0 <image.raw>`, `rkdeveloptool rd`.
 5. Set DIP switch 4 back and boot. The serial console (UART2,
    1 500 000 baud; in the Cluster Box: CONSOLE in the BMC web UI) must
-   show `enabling system extension openmiop 0.7.1-v1.14.7`.
+   show `enabling system extension openmiop 0.7.1-v1.14.9`.
 6. Apply the machine configuration with `machine.install.disk:
    /dev/mmcblk0`, `machine.install.image` set to the installer above and
    the [omi0 documents](#machine-configuration-for-omi0).
@@ -183,9 +183,9 @@ parameters (queues, CPUs, offloads) go into
 ## Upgrade a node
 
 ```sh
-talosctl -n <node> upgrade --image ghcr.io/roysbike/mixtile-talos-installer@sha256:f3afbb0c4fb5238bf58195b0d20477aae4ae335294cbc454917d27d3dac6c249
+talosctl -n <node> upgrade --image ghcr.io/roysbike/mixtile-talos-installer:v0.7.4
 talosctl -n <node> patch mc --mode no-reboot \
-  -p '{"machine":{"install":{"image":"ghcr.io/roysbike/mixtile-talos-installer@sha256:f3afbb0c4fb5238bf58195b0d20477aae4ae335294cbc454917d27d3dac6c249"}}}'
+  -p '{"machine":{"install":{"image":"ghcr.io/roysbike/mixtile-talos-installer:v0.7.4"}}}'
 ```
 
 * **One node at a time.** Before the next node: etcd has all members,
@@ -208,8 +208,8 @@ talosctl -n <node> patch mc --mode no-reboot \
 ## Verify
 
 ```sh
-talosctl -n <node> version                        # Tag: v1.14.7
-talosctl -n <node> get extensions                 # openmiop 0.7.1-v1.14.7, drbd, zfs, ...
+talosctl -n <node> version                        # Tag: v1.14.9
+talosctl -n <node> get extensions                 # openmiop 0.7.1-v1.14.9, drbd, zfs, ...
 talosctl -n <node> dmesg | grep openmiop          # "peer N up, 4 queues, doorbell, checksum offload"
 talosctl -n <node> get links | grep omi0          # alias omi0, up
 talosctl -n <node> get kernelmodulestatus | grep blade3   # blade3_leds, blade3_nvme_recover

@@ -5,6 +5,8 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.7.4] - 2026-12-26
+
 ### Changed
 
 - Talos v1.14.9 (Linux 6.18.70, etcd 3.7.5, runc 1.5.4, containerd
